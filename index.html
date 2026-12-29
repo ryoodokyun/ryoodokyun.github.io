@@ -134,6 +134,23 @@ footer{font-size:14px;border-top:1px solid var(--rule);padding:24px 0;margin-top
  article[hidden]{display:block}
 }
 
+/* Lists and skill categories in the Experience section */
+section+#experience{border-top:1px solid var(--rule);padding-top:32px;margin-top:36px}
+@media(max-width:800px){section+#experience{margin-top:26px;padding-top:24px}}
+#experience ul{padding-left:21px;margin:12px 0 0}
+#experience li{padding-left:3px;break-inside:avoid}
+#experience li+li{margin-top:16px}
+#experience li::marker{color:var(--blue)}
+#experience .row{margin-bottom:1px}
+#experience .row strong{font-size:16px}
+#experience p,#experience dd{margin:0;color:var(--sub);font-size:15px}
+#experience .institution{font-size:16px;color:var(--body);margin-top:-9px}
+#experience dl{margin:0}
+#experience dl>div{display:grid;grid-template-columns:182px minmax(0,1fr);gap:16px;break-inside:avoid}
+#experience dl>div+div{margin-top:12px}
+#experience dt{color:var(--ink);font-size:15px;font-weight:600}
+@media(max-width:980px){#experience .row span{display:block}}
+@media(max-width:580px){#experience dl>div{display:block}#experience li+li{margin-top:18px}}
 </style>
 
 </head>
@@ -307,16 +324,52 @@ footer{font-size:14px;border-top:1px solid var(--rule);padding:24px 0;margin-top
     <p>Information Technology Research Center support program, IITP, funded by MSIT, Korea</p>
    </div>
   </section>
-  <section id="experience">
-   <h2>Experience &amp; Skills</h2>
-   <div class="item"><h3>Teaching at Seoul National University</h3>
-    <p>400.018 Creative Engineering Design · Fall 2025</p>
-    <p>430.469 Design of Network Protocols with Experiments · Fall 2021 and 2022<br>Network Simulation using ns-3</p></div>
-   <div class="item"><h3>Leadership at NETLAB</h3><p>Laboratory Captain · January – December 2024</p><p>IoT Team Leader · January – September 2022</p></div>
-   <div class="item"><h3>Ultra Light Vehicle Pilot License</h3><p>Unmanned Multicopter, Class 3 · Korea Transport Safety Authority · May 11, 2023</p></div>
-   <div class="item"><h3>Skills</h3><p>Programming and development · C, C++, Python, MATLAB, Android Studio</p>
-    <p>Tools · Git, Vim, Visual Studio Code, LaTeX</p><p>Languages · Korean and English</p></div>
-  </section>
+  <div id="experience">
+   <section id="teaching">
+    <h2>Teaching</h2>
+    <p class="institution">Department of Electrical and Computer Engineering, Seoul National University</p>
+    <ul>
+     <li>
+      <div class="row"><strong>Creative Engineering Design</strong><span>Fall 2025</span></div>
+      <p>Course 400.018</p>
+     </li>
+     <li>
+      <div class="row"><strong>Design of Network Protocols with Experiments</strong><span>Fall 2021, Fall 2022</span></div>
+      <p>Course 430.469 · Network Simulation using ns-3</p>
+     </li>
+    </ul>
+   </section>
+   <section id="leadership">
+    <h2>Leadership</h2>
+    <p class="institution">Ubiquitous Network Laboratory (NETLAB), Seoul National University</p>
+    <ul>
+     <li><div class="row"><strong>Laboratory Captain</strong><span>January – December 2024</span></div></li>
+     <li><div class="row"><strong>IoT Team Leader</strong><span>January – September 2022</span></div></li>
+    </ul>
+   </section>
+   <section id="license">
+    <h2>Pilot License</h2>
+    <ul>
+     <li>
+      <div class="row"><strong>Ultra Light Vehicle Pilot License</strong><span>Issued May 11, 2023</span></div>
+      <p>Unmanned Multicopter, Class 3 · Korea Transport Safety Authority</p>
+     </li>
+    </ul>
+   </section>
+   <section id="skills">
+    <h2>Skills</h2>
+    <dl>
+     <div><dt>Programming</dt><dd>C, C++, Python, MATLAB</dd></div>
+     <div><dt>Network simulation</dt><dd>ns-3</dd></div>
+     <div><dt>Wireless systems</dt><dd>UWB ranging and radar sensing, Wi-Fi coexistence, Bluetooth Low Energy (BLE)</dd></div>
+     <div><dt>UAV navigation</dt><dd>Sensor fusion, localization, and path planning</dd></div>
+     <div><dt>Development tools</dt><dd>Android Studio, Visual Studio Code, Vim</dd></div>
+     <div><dt>Version control</dt><dd>Git</dd></div>
+     <div><dt>Technical writing</dt><dd>LaTeX</dd></div>
+     <div><dt>Languages</dt><dd>Korean and English · Reading, writing, and speaking</dd></div>
+    </dl>
+   </section>
+  </div>
   <footer>© Dokyun Ryoo <a href="#top">Back to top ↑</a></footer>
  </main>
 </div>
