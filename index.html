@@ -147,6 +147,14 @@ section+#experience{border-top:1px solid var(--rule);padding-top:32px;margin-top
 #experience p{margin:0;color:var(--sub);font-size:15px}
 @media(max-width:980px){#experience .row span{display:block}}
 @media(max-width:580px){#experience li+li{margin-top:18px}}
+.google-credentials{display:grid;grid-template-columns:max-content 1fr;gap:5px 18px;margin:7px 0 0;font-size:14px;color:var(--sub)}
+.google-credentials dd{margin:0;border-left:1px solid var(--rule);padding-left:18px}
+@media(max-width:980px){
+ .google-credentials{display:block}
+ .google-credentials dt{color:var(--body);font-weight:500}
+ .google-credentials dd{border:0;padding:0}
+ .google-credentials dd+dt{margin-top:9px}
+}
 </style>
 
 </head>
@@ -335,9 +343,13 @@ section+#experience{border-top:1px solid var(--rule);padding-top:32px;margin-top
     <h2>Licenses &amp; Certifications</h2>
     <ul>
      <li>
-      <div class="row"><strong>Google for Education</strong></div>
-      <div class="row"><span>Gemini Certified Faculty</span><span>Issued Dec 29, 2026 · Expires Dec 29, 2029</span></div>
-      <div class="row"><span>Gemini Certified University Student</span><span>Issued Dec 29, 2026 · Expires Dec 29, 2029</span></div>
+      <div class="row"><strong>Google for Education</strong><span>Issued Dec 29, 2026 · Expires Dec 29, 2029</span></div>
+      <dl class="google-credentials">
+       <dt>Gemini Certified Faculty</dt>
+       <dd>AI-assisted research, teaching, and assessment</dd>
+       <dt>Gemini Certified University Student</dt>
+       <dd>Critical evaluation of AI-generated content</dd>
+      </dl>
      </li>
      <li>
       <div class="row"><strong>Ultra Light Vehicle Pilot License</strong><span>Issued May 11, 2023</span></div>
