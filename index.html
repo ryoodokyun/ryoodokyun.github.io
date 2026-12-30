@@ -135,18 +135,34 @@ footer{font-size:14px;border-top:1px solid var(--rule);padding:24px 0;margin-top
  article[hidden]{display:block}
 }
 
-/* Lists in the Experience section */
+/* Shared markers for profile, publications, patents, projects and experience. */
+main ul{list-style:none;margin:0;padding:0}
+main .item,.papers article,#experience li{position:relative;padding-left:24px}
+main .item::before,.papers article::before,#experience li::before{
+ content:"";position:absolute;left:4px;top:12px;transform:translateY(-50%);
+ width:5px;height:5px;border-radius:50%;background:var(--blue)
+}
+.papers article::before{top:30px}
+@media(max-width:580px){
+ main .item,.papers article,#experience li{padding-left:21px}
+}
+@media print{
+ main .item::before,.papers article::before,#experience li::before{print-color-adjust:exact}
+}
+
+/* Experience */
 section+#experience{border-top:1px solid var(--rule);padding-top:32px;margin-top:36px}
 @media(max-width:800px){section+#experience{margin-top:26px;padding-top:24px}}
-#experience ul{padding-left:21px;margin:12px 0 0}
-#experience li{padding-left:3px;break-inside:avoid}
-#experience li+li{margin-top:16px}
-#experience li::marker{color:var(--blue)}
+#experience li{break-inside:avoid}
+#license li+li{margin-top:16px}
+#lectures h2{margin-bottom:12px}
+#lectures li{line-height:1.45}
+#lectures li+li{margin-top:4px}
 #experience .row{margin-bottom:1px}
 #experience .row strong{font-size:16px}
 #experience p{margin:0;color:var(--sub);font-size:15px}
 @media(max-width:980px){#experience .row span{display:block}}
-@media(max-width:580px){#experience li+li{margin-top:18px}}
+@media(max-width:580px){#license li+li{margin-top:18px}}
 </style>
 
 </head>
@@ -308,8 +324,8 @@ section+#experience{border-top:1px solid var(--rule);padding-top:32px;margin-top
   </section>
   <section id="patents">
    <h2>Patent Applications</h2>
-   <ul style="padding-left:21px;margin:0">
-    <li class="item" style="padding-left:3px">
+   <ul>
+    <li class="item">
      <h3>Apparatus and Method for Guiding an Unmanned Aerial Vehicle Using Iterative Trajectory Correction Based on a Single Reference Tag</h3>
      <p>Saewoong Bahk and <strong class="highlight">Dokyun Ryoo</strong></p>
      <p><strong class="highlight">Korean Patent Application No. 10-2026-0074645</strong>, Apr. 2026.</p>
